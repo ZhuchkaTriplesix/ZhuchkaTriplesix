@@ -46,8 +46,8 @@
   <!-- Column 3: Total Repositories (Personal + Orgs) -->
   <g transform="translate(444, 68)">
     <text y="0" class="lbl">TOTAL REPOS</text>
-    <text y="38" class="val" fill="#ff4d8d">171</text>
-    <text y="58" class="sub" fill="#63697e">70 USER • 101 ORGS</text>
+    <text y="38" class="val" fill="#ff4d8d">157</text>
+    <text y="58" class="sub" fill="#63697e">55 USER • 102 ORGS</text>
   </g>
 
   <!-- Vertical Divider 3 -->
@@ -56,7 +56,7 @@
   <!-- Column 4: Pull Requests -->
   <g transform="translate(656, 68)">
     <text y="0" class="lbl">PULL REQUESTS</text>
-    <text y="38" class="val" fill="#f0f2f8">1,987</text>
+    <text y="38" class="val" fill="#f0f2f8">2,004</text>
     <text y="58" class="sub" fill="#63697e">REVIEWS &amp; MERGES</text>
   </g>
 </svg>
